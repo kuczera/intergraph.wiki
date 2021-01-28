@@ -12,7 +12,9 @@ password : sftp://134.93.14.222
 ## Database credentials
 
 DBHOST=bolt://jlu-buster.mni.thm.de:10211
+
 DBUSER=neo4j
+
 DBPW=1234
 
 # Clone git repository on the server
