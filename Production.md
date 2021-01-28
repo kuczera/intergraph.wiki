@@ -35,7 +35,7 @@ You will probably need server authorizations to do git commands.
 
 To deploy on production open `./src/environments/environment.prod.ts` and modify the `apiUrl` variable to listen to corresponding backend url.
 
-Run `ng build` to build the project. The build artifacts will be stored in the dist/ directory. 
+Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory. 
 
 # Transfer Front-end static files 
 
@@ -46,8 +46,8 @@ Run `ng build` to build the project. The build artifacts will be stored in the d
 
 Since static files are uploaded on the server, all we have left is to run backend to allow dialog with database. 
 
-Make sure that database creditentials correctly written in `.env` file.
+Make sure that database creditentials are correctly written in `.env` file.
 
 1. Connect to server via ssh command on a terminal : `ssh intergraph@134.93.14.222`
-2. Move to clone the back-end directory of the project repository (Intergraph clone repository should be place on /var/www/html/)
+2. Move to clone the back-end directory of the project repository (Intergraph clone repository should be placed on /var/www/html/)
 3. Run `pm2 start "npm run start"` command to start backend
