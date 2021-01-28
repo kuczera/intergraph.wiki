@@ -1,15 +1,29 @@
 This wiki shows how to succeed to a production phase, building and deploying intergraph project on a server.
 
+# Credentials
+
+## Server credentials
+Host : sftp://134.93.14.222
+user : intergraph
+password : sftp://134.93.14.222
+
+## Database credentials
+DBHOST=bolt://jlu-buster.mni.thm.de:10211
+DBUSER=neo4j
+DBPW=1234
+
 # Clone git repository on the server
 
 In order to easily deploy project, we recommand to clone git repo on the server. 
 
-Once you have done with that, you will only need to `git pull` to retrieve recent commits on new branch
+Once you have done with that, you will only need to `git pull` to retrieve recent commits on master branch.
+
+You will probably need server authorizations to do git commands.
 
 ## Clone repository
 1. Connect to server via ssh command on a terminal : `ssh intergraph@134.93.14.222`
 2. Move to `var/www/html` directory. 
-3. Git clone the project : `git clone` 
+3. Git clone the project : `git clone https://github.com/kuczera/intergraph.git`
 
 
 # Build Front-end Project
@@ -26,6 +40,8 @@ Run `ng build` to build the project. The build artifacts will be stored in the d
 # Running Back-end processus
 
 Since static files are uploaded on the server, all we have left is to run backend to allow dialog with database. 
+
+Make sure that database creditentials correctly written in `.env` file.
 
 1. Connect to server via ssh command on a terminal : `ssh intergraph@134.93.14.222`
 2. Move to clone the back-end directory of the project repository (Intergraph clone repository should be place on /var/www/html/)
