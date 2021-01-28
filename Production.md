@@ -19,7 +19,7 @@ DBPW=1234
 
 # Clone git repository on the server
 
-In order to easily deploy project, we recommand to clone git repo on the server. 
+In order to easily deploy project, we recommand to clone git repo on the server side. 
 
 Once you have done with that, you will only need to `git pull` to retrieve recent commits on master branch.
 
