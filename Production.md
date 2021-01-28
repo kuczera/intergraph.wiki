@@ -2,6 +2,10 @@ This wiki shows how to succeed to a production phase, building and deploying int
 
 # Build Front-end Project
 
+To deploy on production open ./src/environments/environment.prod.ts and modify the apiUrl variable to listen to corresponding backend url.
+
+Run ng build to build the project. The build artifacts will be stored in the dist/ directory. 
+
 # Transfer Front-end static files 
 
 1. Connect to the server adress using sftp protocol.
