@@ -4,7 +4,7 @@ This wiki shows how to succeed to a production phase, building and deploying int
 
 To deploy on production open ./src/environments/environment.prod.ts and modify the apiUrl variable to listen to corresponding backend url.
 
-Run ng build to build the project. The build artifacts will be stored in the dist/ directory. 
+Run `ng build` to build the project. The build artifacts will be stored in the dist/ directory. 
 
 # Transfer Front-end static files 
 
@@ -15,6 +15,6 @@ Run ng build to build the project. The build artifacts will be stored in the dis
 
 Since static files are uploaded on the server, all we have left is to run backend to allow dialog with database. 
 
-1. Connect to server via ssh command on a terminal. (ex: ssh intergraph@134.93.14.222)
+1. Connect to server via ssh command on a terminal : `ssh intergraph@134.93.14.222`
 2. Move to clone the back-end directory of the project repository (Intergraph clone repository should be place on /var/www/html/)
-3. Run 'pm2 start "npm run start"' command to start backend
+3. Run `pm2 start "npm run start"` command to start backend
