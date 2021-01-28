@@ -1,5 +1,17 @@
 This wiki shows how to succeed to a production phase, building and deploying intergraph project on a server.
 
+# Clone git repository on the server
+
+In order to easily deploy project, we recommand to clone git repo on the server. 
+
+Once you have done with that, you will only need to `git pull` to retrieve recent commits on new branch
+
+## Clone repository
+1. Connect to server via ssh command on a terminal : `ssh intergraph@134.93.14.222`
+2. Move to `var/www/html` directory. 
+3. Git clone the project : `git clone` 
+
+
 # Build Front-end Project
 
 To deploy on production open `./src/environments/environment.prod.ts` and modify the `apiUrl` variable to listen to corresponding backend url.
@@ -9,7 +21,7 @@ Run `ng build` to build the project. The build artifacts will be stored in the d
 # Transfer Front-end static files 
 
 1. Connect to the server adress using sftp protocol.
-2. Drag static files (including index.html) from dist/ folder to var/www/html/ destination folder.
+2. Drag static files (including index.html) from `dist/` folder to `var/www/html/` destination folder.
 
 # Running Back-end processus
 
