@@ -2,9 +2,10 @@ This wiki shows how to succeed to a production phase, building and deploying int
 
 # Build Front-end Project
 
-# Deploy Front-end project on server
+# Transfer Front-end static files 
 
-
+1. Connect to the server adress using sftp protocol.
+2. Drag static files (including index.html) from dist/ folder to var/www/html/ destination folder.
 
 # Running Back-end processus
 
