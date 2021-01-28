@@ -4,7 +4,9 @@ This wiki shows how to succeed to a production phase, building and deploying int
 
 ## Server credentials
 Host : sftp://134.93.14.222
+
 user : intergraph
+
 password : sftp://134.93.14.222
 
 ## Database credentials
