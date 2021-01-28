@@ -31,7 +31,7 @@ You will probably need server authorizations to do git commands.
 3. Git clone the project : `git clone https://github.com/kuczera/intergraph.git`
 
 
-# Build Front-end Project
+# Build Front-end module
 
 To deploy on production open `./src/environments/environment.prod.ts` and modify the `apiUrl` variable to listen to corresponding backend url.
 
