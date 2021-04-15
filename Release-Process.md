@@ -36,7 +36,9 @@ You will probably need server authorizations to do git commands.
 To deploy on production open `./src/environments/environment.prod.ts` and modify the `apiUrl` variable to listen to corresponding backend url.
 In our case, you have to put `http://134.93.14.222:8080` which is the ip address of our server.
 
-Run `ng build --prod` to build the project. The build artifacts will be stored in the `dist/` directory. 
+Run `ng build --prod` to build the project. The build artifacts will be stored in the `dist/` directory.
+If you have also to changes backend, simply go to intergraph/intergraph-backend and run `npm run build`. 
+The build artifacts will be stored in the dist/ directory of backend.
 
 # Transfer Front-end static files 
 
