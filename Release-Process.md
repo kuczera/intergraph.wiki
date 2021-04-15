@@ -7,7 +7,7 @@ Host : sftp://134.93.14.222
 
 user : intergraph
 
-password : sftp://134.93.14.222
+password : Q469daeSYSNRBXgU
 
 ## Database credentials
 
@@ -27,20 +27,21 @@ You will probably need server authorizations to do git commands.
 
 ## Clone repository
 1. Connect to server via ssh command on a terminal : `ssh intergraph@134.93.14.222`
-2. Move to `var/www/html` directory. 
+2. Move to `var/www/html/regesta` directory (it should already exists a cloned project). 
 3. Git clone the project : `git clone https://github.com/kuczera/intergraph.git`
 
 
 # Build Front-end module
 
 To deploy on production open `./src/environments/environment.prod.ts` and modify the `apiUrl` variable to listen to corresponding backend url.
+In our case, you have to put `http://134.93.14.222:8080` which is the ip address of our server.
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory. 
+Run `ng build --prod` to build the project. The build artifacts will be stored in the `dist/` directory. 
 
 # Transfer Front-end static files 
 
 1. Connect to the server adress using sftp protocol.
-2. Drag static files (including index.html) from `dist/` folder to `var/www/html/` destination folder.
+3. Drag static files (including index.html) from `dist/` folder to `var/www/html/regesta` destination folder.
 
 # Running Back-end processus
 
@@ -50,4 +51,4 @@ Make sure that database creditentials are correctly written in `.env` file.
 
 1. Connect to server via ssh command on a terminal : `ssh intergraph@134.93.14.222`
 2. Move to clone the back-end directory of the project repository (Intergraph clone repository should be placed on /var/www/html/)
-3. Run `pm2 start "npm run start"` command to start backend
+3. Run `pm2 start "npm run start" --name "name_of_your_process"` command to start backend
