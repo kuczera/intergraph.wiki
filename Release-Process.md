@@ -31,14 +31,24 @@ You will probably need server authorizations to do git commands.
 3. Git clone the project : `git clone https://github.com/kuczera/intergraph.git`
 
 
-# Build Front-end module
+# Build app
 
-To deploy on production open `./src/environments/environment.prod.ts` and modify the `apiUrl` variable to listen to corresponding backend url.
+Frontend: 
+Go to the intergraph-frontend folder 
+
+Open `./src/environments/environment.prod.ts` and modify the `apiUrl` variable to listen to corresponding backend url.
 In our case, you have to put `http://134.93.14.222:8080` which is the ip address of our server.
 
-Run `ng build --prod` to build the project. The build artifacts will be stored in the `dist/` directory.
-If you have also to changes backend, simply go to intergraph/intergraph-backend and run `npm run build`. 
+Run `ng build --prod` to build the project.
+The build artifacts will be stored in the `dist/` directory.
+
+Backend:
+If you have changes in the backend, go to the intergraph-backend folder and run `npm run build`. 
 The build artifacts will be stored in the dist/ directory of backend.
+Caution: the frontend apiUrl (environment.prod.ts) must match with the backend listen port (index.ts)
+
+If the frontend is in a subfolder of the server (http://134.93.14.222/regesta) you need to modify the produced index.html:
+<base href="/regesta/">
 
 # Transfer Front-end static files 
 
