@@ -46,7 +46,8 @@ If the frontend is in a subfolder of the server (like in http://134.93.14.222/re
 \<base href="/regesta/"\>
 
 Backend:
-If you have changes in the backend, go to the intergraph-backend folder and run `npm run build`. 
+Make sure that database creditentials are correctly written in `.env` file.
+Go to the intergraph-backend folder and run `npm run build`. 
 The build artifacts will be stored in the dist/ directory of backend.
 Caution: the frontend apiUrl (environment.prod.ts) must match with the backend listen port (index.ts)
 
@@ -54,14 +55,13 @@ Caution: the frontend apiUrl (environment.prod.ts) must match with the backend l
 # Transfer Front-end static files 
 
 1. Connect to the server adress using sftp protocol.
-3. Drag static files (including index.html) from `dist/` folder to `var/www/html/regesta` destination folder.
+2. Frontend; Drag files from `dist/` folder to `var/www/html/regesta` folder.
+3. Backend; Drag files from `dist/` folder to `var/www/html/regesta/intergraph/intergraph-backend/dist` folder.
 
 # Running Back-end processus
 
 Since static files are uploaded on the server, all we have left is to run backend to allow dialog with database. 
 
-Make sure that database creditentials are correctly written in `.env` file.
-
 1. Connect to server via ssh command on a terminal : `ssh intergraph@134.93.14.222`
-2. Move to clone the back-end directory of the project repository (Intergraph clone repository should be placed on /var/www/html/)
-3. Run `pm2 start "npm run start" --name "name_of_your_process"` command to start backend
+2. Move to var/www/html/regesta/intergraph/intergraph-backend/dist
+3. Type `pm2 start "npm run start" --name "regesta"` command to start backend
