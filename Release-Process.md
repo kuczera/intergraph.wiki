@@ -48,7 +48,7 @@ The build artifacts will be stored in the dist/ directory of backend.
 Caution: the frontend apiUrl (environment.prod.ts) must match with the backend listen port (index.ts)
 
 If the frontend is in a subfolder of the server (http://134.93.14.222/regesta) you need to modify the produced index.html:
-<base href="/regesta/">
+base href="/regesta/"
 
 # Transfer Front-end static files 
 
