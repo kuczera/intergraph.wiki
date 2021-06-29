@@ -42,13 +42,14 @@ In our case, you have to put `http://134.93.14.222:8080` which is the ip address
 Run `ng build --prod` to build the project.
 The build artifacts will be stored in the `dist/` directory.
 
+If the frontend is in a subfolder of the server (like in http://134.93.14.222/regesta) you need to modify the produced index.html:
+\<base href="/regesta/"\>
+
 Backend:
 If you have changes in the backend, go to the intergraph-backend folder and run `npm run build`. 
 The build artifacts will be stored in the dist/ directory of backend.
 Caution: the frontend apiUrl (environment.prod.ts) must match with the backend listen port (index.ts)
 
-If the frontend is in a subfolder of the server (http://134.93.14.222/regesta) you need to modify the produced index.html:
-base href="/regesta/"
 
 # Transfer Front-end static files 
 
