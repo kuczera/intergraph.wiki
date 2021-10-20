@@ -55,8 +55,8 @@ Caution: the frontend apiUrl (environment.prod.ts) must match with the backend l
 # Transfer Front-end static files 
 
 1. Connect to the server adress using sftp protocol.
-2. Frontend; Drag files from `dist/` folder to `var/www/html/regesta` folder.
-3. Backend; Drag files from `dist/` folder to `var/www/html/regesta/intergraph/intergraph-backend/dist` folder.
+2. Frontend; Drag files from `dist/` folder to `/var/www/html/regesta` folder.
+3. Backend; Drag files from `dist/` folder to `/var/www/html/regesta/intergraph/intergraph-backend/dist` folder.
 4. Backend: if the bolt access to the database changed, drag the intergraph-backend/.env file to intergraph-backend/src
 
 # Running Back-end processus
@@ -64,5 +64,5 @@ Caution: the frontend apiUrl (environment.prod.ts) must match with the backend l
 Since static files are uploaded on the server, all we have left is to run backend to allow dialog with database. 
 
 1. Connect to server via ssh command on a terminal : `ssh intergraph@134.93.14.222`
-2. Move to var/www/html/regesta/intergraph/intergraph-backend/dist
+2. Move to /var/www/html/regesta/intergraph/intergraph-backend/dist
 3. Type `pm2 start "npm run start" --name "regesta"` command to start backend
